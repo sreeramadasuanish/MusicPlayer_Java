@@ -1,0 +1,16 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Launch Proto3",
+            "request": "launch",
+            "mainClass": "Proto3",
+            "projectName": "Proto3",
+            "classPaths": [
+                "${workspaceFolder}"
+            ],
+            "console": "integratedTerminal"
+        }
+    ]
+}

@@ -1,0 +1,8 @@
+{
+    "java.project.referencedLibraries": [
+        "${workspaceFolder}/javazoom/**/*.class"
+    ],
+    "java.project.sourcePaths": [
+        "${workspaceFolder}"
+    ]
+}
